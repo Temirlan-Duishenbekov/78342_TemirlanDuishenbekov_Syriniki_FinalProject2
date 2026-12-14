@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace _78342_TemirlanDuishenbekov_Project2.Properties
+namespace Syriniki_Project2.Properties
 {
 
 
@@ -44,7 +44,7 @@ namespace _78342_TemirlanDuishenbekov_Project2.Properties
             {
                 if ((resourceMan == null))
                 {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("_78342_TemirlanDuishenbekov_Project2.Properties.Resources", typeof(Resources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Syriniki_Project2.Properties.Resources", typeof(Resources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;

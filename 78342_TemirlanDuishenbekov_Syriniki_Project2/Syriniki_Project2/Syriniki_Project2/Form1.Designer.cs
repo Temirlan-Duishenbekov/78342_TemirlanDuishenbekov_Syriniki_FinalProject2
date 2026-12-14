@@ -1,4 +1,4 @@
-﻿namespace _78342_TemirlanDuishenbekov_Project2
+﻿namespace Syriniki_Project2
 {
     partial class Form1
     {
@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
             this.My_Home_Applicant_Shop = new System.Windows.Forms.Label();
             this.Add_Products = new System.Windows.Forms.Button();
             this.See_Products = new System.Windows.Forms.Button();
@@ -36,15 +35,6 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.SuspendLayout();
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(544, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(51, 20);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "label1";
             // 
             // My_Home_Applicant_Shop
             // 
@@ -64,6 +54,7 @@
             this.Add_Products.TabIndex = 2;
             this.Add_Products.Text = "Add Products";
             this.Add_Products.UseVisualStyleBackColor = true;
+            this.Add_Products.Click += new System.EventHandler(this.Add_Products_Click);
             // 
             // See_Products
             // 
@@ -74,6 +65,7 @@
             this.See_Products.TabIndex = 3;
             this.See_Products.Text = "See Products";
             this.See_Products.UseVisualStyleBackColor = true;
+            this.See_Products.Click += new System.EventHandler(this.See_Products_Click);
             // 
             // Exit
             // 
@@ -84,15 +76,17 @@
             this.Exit.TabIndex = 4;
             this.Exit.Text = "Exit";
             this.Exit.UseVisualStyleBackColor = true;
+            this.Exit.Click += new System.EventHandler(this.Exit_Click);
             // 
             // label3
             // 
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.label3.Location = new System.Drawing.Point(80, 362);
+            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(232, 45);
             this.label3.TabIndex = 5;
-            this.label3.Text = "My Home Applicant Shop";
+            this.label3.Text = "Group Syriniki";
             // 
             // label2
             // 
@@ -116,10 +110,11 @@
             this.Controls.Add(this.See_Products);
             this.Controls.Add(this.Add_Products);
             this.Controls.Add(this.My_Home_Applicant_Shop);
-            this.Controls.Add(this.label1);
             this.Name = "Form1";
-            this.Text = "Form1";
-            this.Load += new System.EventHandler(this.Form1_Load);
+            this.Text = "Syriniki - Home Appliance Shop";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -127,7 +122,6 @@
 
         #endregion
 
-        private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label My_Home_Applicant_Shop;
         private System.Windows.Forms.Button Add_Products;
         private System.Windows.Forms.Button See_Products;

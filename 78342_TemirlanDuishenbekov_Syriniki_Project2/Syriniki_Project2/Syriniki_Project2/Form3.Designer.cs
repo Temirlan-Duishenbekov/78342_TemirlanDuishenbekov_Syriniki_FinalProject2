@@ -1,4 +1,4 @@
-﻿namespace _78342_TemirlanDuishenbekov_Project2
+﻿namespace Syriniki_Project2
 {
     partial class Form3
     {
@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             this.F3_combobox = new System.Windows.Forms.ComboBox();
-            this.Show = new System.Windows.Forms.Button();
+            this.Show_Button = new System.Windows.Forms.Button();
             this.listBox1 = new System.Windows.Forms.ListBox();
             this.Show_information = new System.Windows.Forms.Button();
             this.Main_Menu = new System.Windows.Forms.Button();
@@ -40,6 +40,7 @@
             // 
             this.F3_combobox.Font = new System.Drawing.Font("Microsoft Sans Serif", 20F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.F3_combobox.FormattingEnabled = true;
+            this.F3_combobox.SelectedIndexChanged += new System.EventHandler(this.F3_combobox_SelectedIndexChanged);
             this.F3_combobox.Location = new System.Drawing.Point(71, 52);
             this.F3_combobox.Name = "F3_combobox";
             this.F3_combobox.Size = new System.Drawing.Size(121, 54);
@@ -47,13 +48,14 @@
             // 
             // Show
             // 
-            this.Show.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.Show.Location = new System.Drawing.Point(198, 52);
-            this.Show.Name = "Show";
-            this.Show.Size = new System.Drawing.Size(138, 54);
-            this.Show.TabIndex = 1;
-            this.Show.Text = "Show";
-            this.Show.UseVisualStyleBackColor = true;
+            this.Show_Button.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.Show_Button.Location = new System.Drawing.Point(198, 52);
+            this.Show_Button.Name = "Show_Button";
+            this.Show_Button.Size = new System.Drawing.Size(138, 54);
+            this.Show_Button.TabIndex = 1;
+            this.Show_Button.Text = "Show";
+            this.Show_Button.UseVisualStyleBackColor = true;
+            this.Show_Button.Click += new System.EventHandler(this.Show_Button_Click);
             // 
             // listBox1
             // 
@@ -73,6 +75,7 @@
             this.Show_information.TabIndex = 3;
             this.Show_information.Text = "Show information";
             this.Show_information.UseVisualStyleBackColor = true;
+            this.Show_information.Click += new System.EventHandler(this.Show_information_Click);
             // 
             // Main_Menu
             // 
@@ -84,6 +87,7 @@
             this.Main_Menu.TabIndex = 4;
             this.Main_Menu.Text = "Main Menu";
             this.Main_Menu.UseVisualStyleBackColor = false;
+            this.Main_Menu.Click += new System.EventHandler(this.Main_Menu_Click);
             // 
             // Show_Product
             // 
@@ -94,7 +98,6 @@
             this.Show_Product.Size = new System.Drawing.Size(229, 37);
             this.Show_Product.TabIndex = 5;
             this.Show_Product.Text = "Show Product";
-            this.Show_Product.Click += new System.EventHandler(this.Show_Product_Click);
             // 
             // Form3
             // 
@@ -106,9 +109,11 @@
             this.Controls.Add(this.Main_Menu);
             this.Controls.Add(this.Show_information);
             this.Controls.Add(this.listBox1);
-            this.Controls.Add(this.Show);
+            this.Controls.Add(this.Show_Button);
             this.Controls.Add(this.F3_combobox);
             this.Name = "Form3";
+            this.Text = "See Products";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -117,7 +122,7 @@
         #endregion
 
         private System.Windows.Forms.ComboBox F3_combobox;
-        private System.Windows.Forms.Button Show;
+        private System.Windows.Forms.Button Show_Button;
         private System.Windows.Forms.ListBox listBox1;
         private System.Windows.Forms.Button Show_information;
         private System.Windows.Forms.Button Main_Menu;

@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace _78342_TemirlanDuishenbekov_Project2.Properties
+namespace Syriniki_Project2.Properties
 {
 
 

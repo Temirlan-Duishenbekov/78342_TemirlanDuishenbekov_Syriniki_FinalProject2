@@ -1,4 +1,4 @@
-﻿namespace _78342_TemirlanDuishenbekov_Project2
+﻿namespace Syriniki_Project2
 {
     partial class Form2
     {
@@ -39,7 +39,7 @@
             this.ID = new System.Windows.Forms.TextBox();
             this.Brand = new System.Windows.Forms.TextBox();
             this.Price = new System.Windows.Forms.TextBox();
-            this.Size = new System.Windows.Forms.TextBox();
+            this.TV_Size = new System.Windows.Forms.TextBox();
             this.Respond_Time = new System.Windows.Forms.TextBox();
             this.Capacity = new System.Windows.Forms.TextBox();
             this.Electricity = new System.Windows.Forms.TextBox();
@@ -54,13 +54,13 @@
             this.Smart = new System.Windows.Forms.CheckBox();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.ADD_TV_G = new System.Windows.Forms.GroupBox();
-            this.ADD_Fridge_G = new System.Windows.Forms.GroupBox();
-            this.ADD_Stove_G = new System.Windows.Forms.GroupBox();
-            this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.ADD_Fridge_G = new System.Windows.Forms.GroupBox();
             this.label8 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.ADD_Stove_G = new System.Windows.Forms.GroupBox();
             this.groupBox1.SuspendLayout();
             this.ADD_TV_G.SuspendLayout();
             this.ADD_Fridge_G.SuspendLayout();
@@ -77,13 +77,14 @@
             this.Back_To_menu.TabIndex = 0;
             this.Back_To_menu.Text = "Back To menu";
             this.Back_To_menu.UseVisualStyleBackColor = false;
+            this.Back_To_menu.Click += new System.EventHandler(this.Back_To_menu_Click);
             // 
             // label2
             // 
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.label2.Location = new System.Drawing.Point(29, 34);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(98, 39);
+            this.label2.Size = new System.Drawing.Size(59, 39);
             this.label2.TabIndex = 2;
             this.label2.Text = "Type:";
             // 
@@ -92,7 +93,7 @@
             this.label56.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.label56.Location = new System.Drawing.Point(29, 84);
             this.label56.Name = "label56";
-            this.label56.Size = new System.Drawing.Size(98, 39);
+            this.label56.Size = new System.Drawing.Size(48, 39);
             this.label56.TabIndex = 3;
             this.label56.Text = "ID:";
             // 
@@ -101,18 +102,19 @@
             this.label55.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.label55.Location = new System.Drawing.Point(29, 135);
             this.label55.Name = "label55";
-            this.label55.Size = new System.Drawing.Size(98, 39);
+            this.label55.Size = new System.Drawing.Size(59, 39);
             this.label55.TabIndex = 4;
             this.label55.Text = "Model:";
             // 
             // label1
             // 
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label1.Location = new System.Drawing.Point(685, 84);
+            this.label1.Location = new System.Drawing.Point(685, 80);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(58, 39);
+            this.label1.Size = new System.Drawing.Size(81, 39);
             this.label1.TabIndex = 5;
             this.label1.Text = "Brand:";
+            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // label3
             // 
@@ -132,6 +134,7 @@
             this.Proceed.TabIndex = 7;
             this.Proceed.Text = "Proceed";
             this.Proceed.UseVisualStyleBackColor = true;
+            this.Proceed.Click += new System.EventHandler(this.Proceed_Click);
             // 
             // Model
             // 
@@ -160,18 +163,18 @@
             // Price
             // 
             this.Price.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.Price.Location = new System.Drawing.Point(770, 135);
+            this.Price.Location = new System.Drawing.Point(785, 135);
             this.Price.Name = "Price";
-            this.Price.Size = new System.Drawing.Size(130, 26);
+            this.Price.Size = new System.Drawing.Size(115, 26);
             this.Price.TabIndex = 11;
             // 
-            // Size
+            // TV_Size
             // 
-            this.Size.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.Size.Location = new System.Drawing.Point(103, 40);
-            this.Size.Name = "Size";
-            this.Size.Size = new System.Drawing.Size(185, 26);
-            this.Size.TabIndex = 12;
+            this.TV_Size.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.TV_Size.Location = new System.Drawing.Point(103, 40);
+            this.TV_Size.Name = "TV_Size";
+            this.TV_Size.Size = new System.Drawing.Size(185, 26);
+            this.TV_Size.TabIndex = 12;
             // 
             // Respond_Time
             // 
@@ -204,7 +207,6 @@
             this.Niose.Name = "Niose";
             this.Niose.Size = new System.Drawing.Size(185, 26);
             this.Niose.TabIndex = 16;
-            this.Niose.TextChanged += new System.EventHandler(this.textBox9_TextChanged);
             // 
             // Number_of_Heaters
             // 
@@ -223,6 +225,7 @@
             this.Add_Stove.TabIndex = 18;
             this.Add_Stove.Text = "Add Stove";
             this.Add_Stove.UseVisualStyleBackColor = true;
+            this.Add_Stove.Click += new System.EventHandler(this.Add_Stove_Click);
             // 
             // Add_Fridge
             // 
@@ -233,6 +236,7 @@
             this.Add_Fridge.TabIndex = 19;
             this.Add_Fridge.Text = "Add Fridge";
             this.Add_Fridge.UseVisualStyleBackColor = true;
+            this.Add_Fridge.Click += new System.EventHandler(this.Add_Fridge_Click);
             // 
             // Add_TV
             // 
@@ -243,6 +247,7 @@
             this.Add_TV.TabIndex = 20;
             this.Add_TV.Text = "Add TV";
             this.Add_TV.UseVisualStyleBackColor = true;
+            this.Add_TV.Click += new System.EventHandler(this.Add_TV_Click);
             // 
             // Oven
             // 
@@ -258,9 +263,10 @@
             // Gas
             // 
             this.Gas.AutoSize = true;
+            this.Gas.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.Gas.Location = new System.Drawing.Point(157, 168);
             this.Gas.Name = "Gas";
-            this.Gas.Size = new System.Drawing.Size(65, 24);
+            this.Gas.Size = new System.Drawing.Size(68, 24);
             this.Gas.TabIndex = 22;
             this.Gas.Text = "Gas";
             this.Gas.UseVisualStyleBackColor = true;
@@ -273,6 +279,7 @@
             this.Type.Name = "Type";
             this.Type.Size = new System.Drawing.Size(185, 28);
             this.Type.TabIndex = 24;
+            this.Type.SelectedIndexChanged += new System.EventHandler(this.Type_SelectedIndexChanged);
             // 
             // Smart
             // 
@@ -304,7 +311,7 @@
             this.groupBox1.Size = new System.Drawing.Size(1040, 278);
             this.groupBox1.TabIndex = 26;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "groupBox1";
+            this.groupBox1.Text = "Product Information";
             // 
             // ADD_TV_G
             // 
@@ -312,7 +319,7 @@
             this.ADD_TV_G.Controls.Add(this.label5);
             this.ADD_TV_G.Controls.Add(this.label4);
             this.ADD_TV_G.Controls.Add(this.Respond_Time);
-            this.ADD_TV_G.Controls.Add(this.Size);
+            this.ADD_TV_G.Controls.Add(this.TV_Size);
             this.ADD_TV_G.Controls.Add(this.Smart);
             this.ADD_TV_G.Controls.Add(this.Add_TV);
             this.ADD_TV_G.Location = new System.Drawing.Point(28, 296);
@@ -321,6 +328,26 @@
             this.ADD_TV_G.TabIndex = 27;
             this.ADD_TV_G.TabStop = false;
             this.ADD_TV_G.Text = "ADD TV";
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.label5.Location = new System.Drawing.Point(22, 114);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(129, 20);
+            this.label5.TabIndex = 27;
+            this.label5.Text = "Respond Time:";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.label4.Location = new System.Drawing.Point(22, 43);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(49, 20);
+            this.label4.TabIndex = 26;
+            this.label4.Text = "Size:";
             // 
             // ADD_Fridge_G
             // 
@@ -339,6 +366,36 @@
             this.ADD_Fridge_G.TabStop = false;
             this.ADD_Fridge_G.Text = "ADD Fridge";
             // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.label8.Location = new System.Drawing.Point(20, 169);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(59, 20);
+            this.label8.TabIndex = 22;
+            this.label8.Text = "Noise:";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.label7.Location = new System.Drawing.Point(16, 107);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(92, 20);
+            this.label7.TabIndex = 21;
+            this.label7.Text = "Electricity:";
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+            this.label6.Location = new System.Drawing.Point(16, 30);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(83, 20);
+            this.label6.TabIndex = 20;
+            this.label6.Text = "Capacity:";
+            // 
             // ADD_Stove_G
             // 
             this.ADD_Stove_G.BackColor = System.Drawing.Color.Gold;
@@ -353,56 +410,6 @@
             this.ADD_Stove_G.TabStop = false;
             this.ADD_Stove_G.Text = "ADD Stove";
             // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label4.Location = new System.Drawing.Point(22, 43);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(49, 20);
-            this.label4.TabIndex = 26;
-            this.label4.Text = "Size:";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label5.Location = new System.Drawing.Point(22, 114);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(129, 20);
-            this.label5.TabIndex = 27;
-            this.label5.Text = "Respond Time:";
-            // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label6.Location = new System.Drawing.Point(16, 30);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(83, 20);
-            this.label6.TabIndex = 20;
-            this.label6.Text = "Capacity:";
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label7.Location = new System.Drawing.Point(16, 107);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(92, 20);
-            this.label7.TabIndex = 21;
-            this.label7.Text = "Electricity:";
-            // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-            this.label8.Location = new System.Drawing.Point(20, 169);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(59, 20);
-            this.label8.TabIndex = 22;
-            this.label8.Text = "Niose:";
-            // 
             // Form2
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
@@ -415,7 +422,8 @@
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.Back_To_menu);
             this.Name = "Form2";
-            this.Text = "Form2";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Add Products";
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.ADD_TV_G.ResumeLayout(false);
@@ -441,7 +449,7 @@
         private System.Windows.Forms.TextBox ID;
         private System.Windows.Forms.TextBox Brand;
         private System.Windows.Forms.TextBox Price;
-        private System.Windows.Forms.TextBox Size;
+        private System.Windows.Forms.TextBox TV_Size;
         private System.Windows.Forms.TextBox Respond_Time;
         private System.Windows.Forms.TextBox Capacity;
         private System.Windows.Forms.TextBox Electricity;
